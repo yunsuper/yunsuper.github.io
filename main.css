@@ -1,0 +1,102 @@
+h1 {
+    text-align: center;
+    font-size: 50px;
+    background: linear-gradient(45deg, #331ada, #000000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 3px 3px 8px rgba(0,0,0,0.3);
+    position: relative;
+    z-index: 1;
+}
+
+.title-wrapper {
+    position: relative;
+    text-align: center;
+    margin: 60px 0;
+}
+
+.title-wrapper::before,.title-wrapper::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(to right, #0f0b3e, #ee97e8);
+}
+
+.title-wrapper::before {
+    top: -20px; /* 위쪽 선 */
+}
+
+.title-wrapper::after {
+    bottom: -20px; /* 아래쪽 선 */
+}
+
+#txt_welcome {
+    text-align: center;
+    margin: 0 auto; 
+    font-size: 30px;
+    margin-bottom: 50px;
+    background-color: rgb(236, 185, 226);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.card {
+    text-align: center;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 6px 20px rgba(0, 0, 0, 0.19);
+    width: fit-content;
+    margin: 5px auto;
+    height: auto;
+    object-fit: cover;
+}
+
+.card_title {
+    font-size: 30px;
+    padding: 10px;
+    color: #fffdff;
+    background-color: #f071d4;
+    border-radius: 5px;
+    margin: 30px auto;
+    width: fit-content;
+    box-shadow: 0 0 15px rgba(222, 30, 183, 0.7), 0 0 30px rgba(51, 51, 255, 0.5);
+    animation: sparkle 2s infinite alternate;
+    
+}
+
+@keyframes sparkle {
+        0% {
+            text-shadow: 0 0 5px #fff, 0 0 10px #ff00cc;
+        }
+        100% {
+            text-shadow: 0 0 10px #fff, 0 0 20px #3333ff, 0 0 30px #ffeb3b;
+        }
+    }
+
+.card_button {
+    font-size: 25px;
+    width: 100px;
+    height: 50px;
+    padding: 10px 20px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    line-height: normal;
+    margin: 10px auto;
+}
+
+.card_button:hover {
+    background-color: #f1d3ed; 
+    border-color: #ffffff; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); 
+}
+
+.card_img {
+    width: 400px;
+    height: 300px;
+}
